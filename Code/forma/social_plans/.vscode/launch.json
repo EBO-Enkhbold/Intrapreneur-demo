@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter (Supabase)",
+      "request": "launch",
+      "type": "dart",
+      "toolArgs": [
+        "--dart-define=SUPABASE_URL=https://vkgugmairrsrqwjtdrxi.supabase.co",
+        "--dart-define=SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZrZ3VnbWFpcnJzcnF3anRkcnhpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjkyOTk4MjQsImV4cCI6MjA4NDg3NTgyNH0.MxAmN-1rBND3srLe4reeinVsJU1S4ZRKswPXhpigwq0"
+      ]
+    }
+  ]
+}
