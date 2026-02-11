@@ -280,13 +280,17 @@ class _PlanDetailPageState extends State<PlanDetailPage> {
     } else if (action == 'cancel') {
       final ok = await showDialog<bool>(
         context: context,
+        useRootNavigator: true,
         builder: (_) => AlertDialog(
           title: const Text('Cancel activity?'),
           content: const Text('This will hide the activity from lists and prevent joins.'),
           actions: [
-            TextButton(onPressed: () => Navigator.of(context).pop(false), child: const Text('Cancel')),
             TextButton(
-              onPressed: () => Navigator.of(context).pop(true),
+              onPressed: () => Navigator.of(context, rootNavigator: true).pop(false),
+              child: const Text('Cancel'),
+            ),
+            TextButton(
+              onPressed: () => Navigator.of(context, rootNavigator: true).pop(true),
               child: const Text('Cancel activity', style: TextStyle(color: Colors.red)),
             ),
           ],
